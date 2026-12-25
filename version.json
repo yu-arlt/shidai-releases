@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "3.2.5",
+  "versionCode": 16,
+  "versionName": "3.2.6",
   "apkUrl": "https://raw.githubusercontent.com/yu-arlt/shidai-releases/main/shidai.apk",
-  "notes": "闪退紧急修复：互传/位置页改懒加载，首页打开不碰地图库；地图缓存改走内部目录并正确初始化，地图加载失败降级提示不闪退，其他功能不受影响。无新增权限，数据不丢。"
+  "notes": "地图修复：osmdroid 资源类包名写错导致地图加载失败（NoClassDefFoundError），已修正，位置页地图应可正常显示拖动选点；地图失败提示带具体原因。注入诊断确认模拟注入正常。无新增权限，数据不丢。"
 }
