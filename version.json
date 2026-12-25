@@ -1,0 +1,6 @@
+{
+  "versionCode": 10,
+  "versionName": "3.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/yu-arlt/shidai-releases/main/shidai.apk",
+  "notes": "新增应用内更新：打开拾袋自动查新版，点一下自己下载安装；首页右上角也可手动检查。"
+}
