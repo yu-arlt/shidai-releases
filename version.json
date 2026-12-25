@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "3.2.0",
+  "versionCode": 11,
+  "versionName": "3.2.1",
   "apkUrl": "https://raw.githubusercontent.com/yu-arlt/shidai-releases/main/shidai.apk",
-  "notes": "新增应用内更新：打开拾袋自动查新版，点一下自己下载安装；首页右上角也可手动检查。"
+  "notes": "修复预览视频全屏体验：全屏按钮悬浮在视频右下角，不再在下方单独占一行；进全屏自动暂停外面预览并从当前进度续播，关全屏把进度带回，全程只有一个声音。"
 }
