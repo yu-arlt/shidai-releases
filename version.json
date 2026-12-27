@@ -1,6 +1,1 @@
-{
-  "versionCode": 21,
-  "versionName": "3.3.4",
-  "apkUrl": "https://raw.githubusercontent.com/yu-arlt/shidai-releases/main/shidai.apk",
-  "notes": "统一版本 v3.3.4：互传避虚拟网卡、下载分区、待确认信任免确认、下载只下选中视频、传输状态历史修复、安全上限、反馈入口、版号显眼显示、刷新设备反馈。数据不丢。"
-}
+{"versionCode":23,"versionName":"3.4.0","apkUrl":"https://github.com/yu-arlt/shidai-releases/releases/download/v3.4.0/shidai-v340.apk","notes":"拾袋 v3.4.0 爬取：给词搜相关页、贴链接拾正文、整站拾取、搜词找图，双端同功能。数据不丢。"}
