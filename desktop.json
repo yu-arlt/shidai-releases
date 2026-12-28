@@ -1,1 +1,6 @@
-{"version":"3.4.1","url":"https://github.com/yu-arlt/shidai-releases/releases/download/v3.4.1/shidai-3.4.1-setup.exe","sha256":"cd77c2599589852986ffd53ec75f873eea20cd901f2f16652cc5d5d8e3a6b918","notes":"拾袋 v3.4.1 安全修复。数据不丢。"}
+{
+  "version": "3.5.0",
+  "url": "https://github.com/yu-arlt/shidai-releases/releases/download/v3.5.0/shidai-3.5.0-setup.exe",
+  "sha256": "71dc03b3676241b74c3810735585dcf238153d5a0781977ba1facaddea81dce1",
+  "notes": "拾袋 v3.5.0 更新"
+}
